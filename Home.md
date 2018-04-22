@@ -20,6 +20,9 @@ Welcome to the Jig wiki!
 - SLF4J
   - https://www.slf4j.org/
   - MIT
+- Apache POI
+  - https://poi.apache.org/
+  - Apache License 2.0
 - graphviz-java
   - https://github.com/nidi3/graphviz-java
   - Apache License 2.0
