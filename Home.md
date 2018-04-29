@@ -26,6 +26,3 @@ Welcome to the Jig wiki!
 - graphviz-java
   - https://github.com/nidi3/graphviz-java
   - Apache License 2.0
-- PlantUML
-  - http://plantuml.com/
-  - GPL
