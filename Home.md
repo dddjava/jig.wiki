@@ -3,11 +3,19 @@
 
 毎週末にリリース。
 
-リリースモジュールは [リリースページ](https://github.com/dddjava/Jig/releases) からダウンロードできるようにします。
-
-## バージョン番号
+リリースモジュールは [リリースページ](https://github.com/dddjava/Jig/releases) からダウンロードできます。
 
 バージョン番号は `{年}.{月}.{週}` で、週は土曜日基準です。2018年4月第4週なら `2018.4.4` になります。
+
+## 手順
+
+- `build.gradle` のバージョン番号を更新
+  - version: `{年}.{月}.{週}`
+- [GitHubでリリースページを作成](https://github.com/dddjava/Jig/releases/new)
+- [CircleCI](https://circleci.com/gh/dddjava/Jig)のリリースビルドから `jig-cli.jar` を取得
+- リリースページのEdit releaseからjarをアップロード
+- `build.gradle` のバージョン番号を更新
+  - version: `{年}.{月}.{週}-SNAPSHOT`
 
 ## リリースノート
 
