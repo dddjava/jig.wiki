@@ -11,11 +11,16 @@
 
 - `build.gradle` のバージョン番号を更新
   - version: `{年}.{月}.{週}`
+- `git commit -am"chore: {年}.{月}.{週} RELEASE`
+- `git tag {年}.{月}.{週}`
+- `git push origin {年}.{月}.{週}`
 - [GitHubでリリースページを作成](https://github.com/dddjava/Jig/releases/new)
 - [CircleCI](https://circleci.com/gh/dddjava/Jig)のリリースビルドから `jig-cli.jar` を取得
 - リリースページのEdit releaseからjarをアップロード
 - `build.gradle` のバージョン番号を更新
   - version: `{年}.{月}.{週}-SNAPSHOT`
+- `git commit -am"chore: {年}.{月}.{週}-SNAPSHOT`
+- `git push origin master`
 
 ## リリースノート
 
