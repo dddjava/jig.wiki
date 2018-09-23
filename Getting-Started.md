@@ -1,3 +1,13 @@
+# コマンドラインで使ってみる
+
+https://github.com/dddjava/Jig/blob/master/jig-cli/README.md
+
+# Gradleプラグインで使ってみる
+
+https://github.com/dddjava/Jig/blob/master/jig-gradle-plugin/README.md
+
+## Circle CIで使ってみる
+
 `.circleci/config.yml` に次を追加してbuildすると、artifactに成果物が格納されます。
 
 ```
@@ -8,7 +18,7 @@
           destination: jig
 ```
 
-# 確認環境
+### 確認環境
 
 - Circle CI 2.0
 - Gradle 4.10
