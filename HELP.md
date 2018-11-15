@@ -1,5 +1,30 @@
 # コマンドライン実行に関するHELP
 
+## 複数のソースディレクトリが存在する
+
+**`2018.11.2` 暫定** see [#207](https://github.com/dddjava/Jig/issues/207)
+
+以下のような構成の場合、 `src/main/java` ディレクトリのJavaファイルしか読み込まれません。
+
+```
+[project root]
+ + src
+ |   + main
+ |       + java
+ + src_gen
+     + main
+         + java
+```
+
+`directory.sources` に上位ディレクトリを指定することで出力できる場合があります。
+
+実行例:
+```
+java -jar jig-cli.jar --directory.sources=./
+```
+
+ただしプロジェクトが巨大な場合や、読み込みたくないJavaファイル、XMLファイルが配下に存在するとエラーになる可能性があります。
+
 ## エラー終了する
 
 「解析対象のクラスが存在しないため処理を中断します。」のログの原因は以下が考えられます。
