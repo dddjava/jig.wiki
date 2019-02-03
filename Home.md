@@ -12,12 +12,9 @@
 
 ## 手順
 
-- `git checkout release`
-- `git merge master`
-- `build.gradle` のバージョン番号を更新してコミット
 - `git tag {年}.{月}.{週}`
 - `git push origin {年}.{月}.{週}`
-    - CircleCIでリリースビルド動き、jcenterにpublishされる。
+    - CircleCIのリリースビルドにて `version=タグ名` でビルドされ、 jcenterにpublishされる。
 - [GitHubでリリースページを作成](https://github.com/dddjava/Jig/releases/new)
 - [CircleCI](https://circleci.com/gh/dddjava/Jig)のリリースビルドから `jig-cli.jar` を取得
 - リリースページのEdit releaseからjarをアップロード
