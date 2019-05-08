@@ -4,4 +4,5 @@
 
 JIGドキュメントおよびログを英語化されます。
 
-https://github.com/dddjava/Jig/tree/master/jig-core/src/main/resources 参照。変なところはPRください。
+`ResourceBundle` を使用しており、[リソースファイル](https://github.com/dddjava/Jig/tree/master/jig-core/src/main/resources)の `*_en.properties` が対象です。
+変なところはPRください。
