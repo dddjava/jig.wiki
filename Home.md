@@ -8,7 +8,11 @@
 
 バージョンなどの詳細は[[JIG開発者向けリリースページ|DEV_RELEASE]]を参照してください。
 
-# 使用しているライブラリ
+# 日本語以外
+
+[[Localization]]
+
+# 使用しているライブラリとライセンス
 
 - Spring Framework
   - https://spring.io/
