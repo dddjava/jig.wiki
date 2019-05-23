@@ -2,35 +2,6 @@
 
 [[Getting Started]]
 
-# リリース
-
-毎週末にリリース。
-
-リリースモジュールは [リリースページ](https://github.com/dddjava/Jig/releases) からダウンロードできます。
-
-バージョン番号は `{年}.{月}.{週}` で、週は土曜日基準です。2018年4月第4週なら `2018.4.4` になります。
-
-## 手順
-
-- `git tag {年}.{月}.{週}`
-- `git push origin {年}.{月}.{週}`
-    - CircleCIのリリースビルドにて `version=タグ名` でビルドされ、 jcenterにpublishされる。
-- [GitHubでリリースページを作成](https://github.com/dddjava/Jig/releases/new)
-- [CircleCI](https://circleci.com/gh/dddjava/Jig)のリリースビルドから `jig-cli.jar` を取得
-- リリースページのEdit releaseからjarをアップロード
-
-## リリースノート
-
-前バージョンからの以下の変更点を記述します。
-
-- 実行方法の追加、削除、変更
-- 出力ファイルの追加、削除、変更
-- 対応されたissue
-
-以下は記述しません。コミットログを参照ください。
-
-- 実行方法および出力ファイルに影響しない変更
-
 # 使用しているライブラリ
 
 - Spring Framework
