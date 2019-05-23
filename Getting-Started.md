@@ -1,28 +1,24 @@
 もしプロダクトがGradleを使用しているなら、Gradleプラグインが手軽です。
 
-それ以外の場合、コマンドライン版
+それ以外の場合、コマンドラインを使用してください。
 
-- [コマンドラインGettingStarted](https://github.com/dddjava/Jig/blob/master/jig-cli/README.md)
-- [Gradleぷらぐいn]
+- [コマンドラインの使い方](https://github.com/dddjava/Jig/blob/master/jig-cli/README.md)
+- [Gradleプラグインの使い方](https://github.com/dddjava/Jig/blob/master/jig-gradle-plugin/README.md
+)
 
-# Gradleプラグインで使ってみる
+# Gradleプラグインを使ってCircleCIで出力する
 
-https://github.com/dddjava/Jig/blob/master/jig-gradle-plugin/README.md
-
-## Circle CIでGradleプラグインを使ってみる
-
-`.circleci/config.yml` に次を追加してbuildすると、artifactに成果物が格納されます。
+Gradleプラグインを使用する場合、 `.circleci/config.yml` に次を追加してbuildすると、artifactに成果物が格納されます。
 
 例:
 ```
       - run: gradle jig
-
       - store_artifacts:
           path: build/jig
           destination: jig
 ```
 
-### 確認環境
+## 確認環境
 
 - Circle CI 2.0
 - Gradle 4.10
