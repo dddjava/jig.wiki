@@ -1,15 +1,19 @@
-# コマンドラインで使ってみる
+もしプロダクトがGradleを使用しているなら、Gradleプラグインが手軽です。
 
-https://github.com/dddjava/Jig/blob/master/jig-cli/README.md
+それ以外の場合、コマンドライン版
+
+- [コマンドラインGettingStarted](https://github.com/dddjava/Jig/blob/master/jig-cli/README.md)
+- [Gradleぷらぐいn]
 
 # Gradleプラグインで使ってみる
 
 https://github.com/dddjava/Jig/blob/master/jig-gradle-plugin/README.md
 
-## Circle CIで使ってみる
+## Circle CIでGradleプラグインを使ってみる
 
 `.circleci/config.yml` に次を追加してbuildすると、artifactに成果物が格納されます。
 
+例:
 ```
       - run: gradle jig
 
