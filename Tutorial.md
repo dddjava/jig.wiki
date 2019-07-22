@@ -8,6 +8,8 @@ JIGは設計とコードをダイレクトに結びづけてフィードバッ�
 
 このチュートリアルではその一端を紹介します。
 
+- [JIGの紹介スライド](https://speakerdeck.com/irof/jigfalseshao-jie)
+
 # JIGを使う準備をしよう
 ## 必要なソフトウェア
 以下をインストールしてください。
@@ -70,11 +72,26 @@ JIGでの開発は以下のようになります。
 範囲や粒度、深さ、精度に制限はありません。
 
 ## 機能とビジネスルール
-JIGが想定しているアーキテクチャは[isolating the domain(三層＋ドメインモデル)](https://github.com/system-sekkei/isolating-the-domain)です。
+JIGが想定しているアーキテクチャは[isolating the domain(三層＋ドメインモデル)](https://github.com/system-sekkei/isolating-the-domain)です。このアーキテクチャは大きく機能とビジネスルールに分けられます。
 
-このアーキテクチャは大きく機能とビジネスルールに分けられます。
+パッケージ構成は次のようになります。
+```
+.
++-- presentation
+|    +-- controller
+|    +-- view
++-- application
+|    +-- service
+|    +-- repository
++-- infrastructure
+|    +-- datasource
+|    +-- transfer
++-- domain
+     +-- type
+     +-- model
+```
 
-機能には機能一覧、サービスメソッド呼び出し図。ビジネスルールにはビジネスルール一覧、パッケージ関連図、区分図などが使用できます。
+機能（`presentation`, `application`, `repository`）には機能一覧、サービスメソッド呼び出し図。ビジネスルール（`domain`）にはビジネスルール一覧、パッケージ関連図、区分図などが使用できます。
 
 ## JIGによる機能の開発
 JIGはSpringMVCを想定しています。他の対応は……PRくれたら考えます！
