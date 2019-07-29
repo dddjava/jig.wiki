@@ -1,6 +1,7 @@
 # 使い方
 
-[[Getting Started]]
+- ざっくりした使い方は [[Getting Started]]
+- 1からの手順は [[Tutorial]]
 
 # リリース頻度
 
