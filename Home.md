@@ -1,7 +1,7 @@
 # 使い方
 
-- ざっくりした使い方は [[Getting Started]]
-- 1からの手順は [[Tutorial]]
+- ざっくりした使い方は [[Getting Started]] を見てください。
+- チュートリアルは [こちら](https://github.com/dddjava/jig-tutorial) にあります。
 
 # リリース頻度
 
