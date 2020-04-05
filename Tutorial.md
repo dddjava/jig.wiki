@@ -1,1 +1,0 @@
-https://github.com/dddjava/jig-tutorial に移動しました。
