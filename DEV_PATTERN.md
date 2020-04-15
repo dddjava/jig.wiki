@@ -1,1 +1,0 @@
-[Scrapbox](https://scrapbox.io/jig/%E9%96%8B%E7%99%BA%E3%83%91%E3%82%BF%E3%83%BC%E3%83%B3) に移動しました。
