@@ -1,4 +1,5 @@
-### [チュートリアル](https://github.com/dddjava/jig-tutorial)
+- [[Getting Started]]
+- [チュートリアル](https://github.com/dddjava/jig-tutorial)
 
 ### 狙い・背景・思想
 
