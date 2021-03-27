@@ -1,1 +1,1 @@
-[機能一覧](./application-list)のレポジトリタブにあるINSERT/SELECT/UPDATE/DELETはMyBatisを使用してる場合のみ出力されます。
+[[機能一覧]]のレポジトリタブにあるINSERT/SELECT/UPDATE/DELETはMyBatisを使用してる場合のみ出力されます。
