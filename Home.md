@@ -1,6 +1,7 @@
-![image](https://user-images.githubusercontent.com/615346/112714024-a4667880-8f1b-11eb-9475-c6c27cb27073.png)
 
-# コンセプト
+
+
+# JIGのコンセプト
 
 - プログラミング言語（Java）でのモデリングを支援するツールです。
 - コードを書くときに頭の中にある暗黙のモデルを可視化します。
@@ -8,4 +9,4 @@
 - コードの意図を可視化することで、意図を持ったコーディングを後押しします。
 - JIGは動作する実行可能モジュールを情報源とします。これにより動作との乖離を最小限にします。
 
-[Scrapbox](https://scrapbox.io/jig/) を参照してください。
+![image](https://user-images.githubusercontent.com/615346/112714024-a4667880-8f1b-11eb-9475-c6c27cb27073.png)
