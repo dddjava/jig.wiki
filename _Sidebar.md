@@ -2,48 +2,44 @@
 
 ### 狙い
 
-- [ソースコードから設計を可視化する](./visualize-design-intent)
-- [ソースコードのみから設計の意図を読み取るのは難しい](./grasp-design-intent)
-- [会話を促進するツールとしてのJIG](./encourage-conversation)
-- [ビジネスルール中心アーキテクチャ](./business-rule-centric-architecture)
-- [素早いフィードバックサイクル](./quick-feedback)
+- [[ソースコードから設計を可視化する]]
+- [[ソースコードのみから設計の意図を読み取るのは難しい]]
+- [[会話を促進するツールとしてのJIG]]
+- [[ビジネスルール中心アーキテクチャ]]
+- [[素早いフィードバックサイクル]]
 
 ### JIGドキュメント
 
-- [パッケージ関連ダイアグラム](./package-relation-diagram)
-- [ビジネスルール関連ダイアグラム](./business-rule-relation-diagram)
-- [集中ビジネスルールツリーダイアグラム ](./business-rule-overconcentration-diagram)
-- [ビジネスルール一覧](./business-rule-list)
-- [区分ダイアグラム](./category-diagram)
-- [区分使用ダイアグラム](./category-usage-diagram)
-- [アーキテクチャダイアグラム](./architecture-diagram)
-- [サービスメソッド呼び出しダイアグラム](./service-method-call-hierarchy-diagram)
-- [ユースケース複合図](./composite-usecase-diagram)
-- [機能一覧](./application-list)
+- [[パッケージ関連ダイアグラム]]
+- [[ビジネスルール関連ダイアグラム]]
+- [[集中ビジネスルールツリーダイアグラム ]]
+- [[ビジネスルール一覧]]
+- [[区分ダイアグラム]]
+- [[区分使用ダイアグラム]]
+- [[アーキテクチャダイアグラム]]
+- [[サービスメソッド呼び出しダイアグラム]]
+- [[ユースケース複合図]]
+- [[機能一覧]]
 
 ### JIGの設定と他ツールとの統合
 
-- [設定ファイル](./settings)
-- [Gradle設定](https://github.com/dddjava/jig/blob/master/jig-gradle-plugin/README.md)
-- [CLIの設定](https://github.com/dddjava/jig/tree/master/jig-cli)
-- [Springとの統合](./spring-integration)
-- [MyBatisとの統合](./mybatis-integration)
+- [[設定ファイル]]
+- [[Gradle設定]]
+- [[CLIの設定]]
+- [[Springとの統合]]
+- [[MyBatisとの統合]]
 
 ### 開発プロセス内でのJIGの使い方
 
-- [新規開発での使い方](./from-scratch)
-- [設計レビュー](./design-review)
-- [リファクタリング](./refactoring)
-- [新加入メンバーへの説明](./intro-to-new-joiner)
+- [[新規開発での使い方]]
+- [[新加入メンバーへの説明]]
 
 ### JIGが提供しないもの
 
-- [そのまま納品物となる包括的で完全なドキュメントのセットは提供しない](./deliverable-document)
-- [インフラ設計や複数サービスにまたがる全体設計は可視化しない](./single-app-design)
-- [UMLやER図などの記法に完全に準拠しない](./uml-er)
-- [DSLからソースコードを生成しない](./dsl)
-
-### RDRAとの対応関係の説明
+- [[そのまま納品物となる包括的で完全なドキュメントのセットは提供しない]]
+- [[インフラ設計や複数サービスにまたがる全体設計は可視化しない]]
+- [[UMLやER図などの記法に完全に準拠しない]]
+- [[DSLからソースコードを生成しない]]
 
 ### 参考リンク
 - [JIGの紹介](https://speakerdeck.com/irof/jigfalseshao-jie)
