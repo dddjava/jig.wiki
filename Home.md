@@ -1,13 +1,11 @@
-# Getting Started
+# はじめての方
 
-## とにかく動かしてみたい
-以下のリポジトリで `./gradlew jig` を実行してみてください
-
-## 使い方を知りたい
-
-## 自分たちのコードに適用したい
-
-- [コマンドライン](https://github.com/dddjava/jig/tree/master/jig-cli)を取得して実行するか、[Gradle](https://github.com/dddjava/jig/tree/master/jig-gradle-plugin)を使用してください。
+- とにかく動かしてみたい
+    - [[Getting Started]]
+- 使い方の流れを知りたい
+    - [チュートリアル](https://github.com/dddjava/jig-tutorial)
+- 自分たちのコードに適用したい
+    - [jig-cli](https://github.com/dddjava/jig/tree/master/jig-cli)を取得して実行するか、[jig-gradle-plugin](https://github.com/dddjava/jig/tree/master/jig-gradle-plugin)を使用してください。
 
 # JIGのコンセプト
 
