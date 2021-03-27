@@ -1,0 +1,1 @@
+JIGは[SpringFramework](https://spring.io/projects/spring-framework)の`@Service`や`@Repository`アノテーションを読み取って、[[サービスメソッド呼び出し図]]や[機能一覧]]を出力します。
