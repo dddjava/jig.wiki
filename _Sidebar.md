@@ -51,6 +51,9 @@
 - [[図の読み取り方]]
 
 ### 参考リンク
+
 - [JIGの紹介](https://speakerdeck.com/irof/jigfalseshao-jie)
 - [コードをどまんなかに据えた設計アプローチ - Speakerdeck](https://speakerdeck.com/irof/kodowodomannakaniju-etashe-ji-apuroti)
-
+- [自分のための道具作りのすすめ](https://speakerdeck.com/irof/zi-fen-falsetamefalsedao-ju-zuo-rifalsesusume)
+- [RDRA2.0のサンプルをJIGを利用して実装してみたよ](https://www.youtube.com/watch?v=Jf8y5fd9OhM&feature=youtu.be) (youtube)
+- [型による会話設計 powered by JIG](https://speakerdeck.com/irof/xing-niyoruhui-hua-she-ji-powered-by-jig)
