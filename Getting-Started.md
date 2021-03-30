@@ -1,8 +1,11 @@
 参照実装プロジェクトを使用して出力までの手順を示します。
 
 # 動作環境
-- JDKがインストールされていること
-- Graphvizがインストールされていること
+- JDK（8以降）がインストールされていること
+- [Graphviz](https://www.graphviz.org/)がインストールされていること
+    - 実行環境から `dot` コマンドが実行できること
+
+うまくいかない場合は[[動作環境のトラブル]]を参照してください。
 
 # 手順
 1. [isolating-the-domain](https://github.com/system-sekkei/isolating-the-domain) をcloneする
