@@ -1,6 +1,7 @@
 - [[Getting Started]]
-- [チュートリアル](https://github.com/dddjava/jig-tutorial)
+- [チュートリアル](https://github.com/dddjava/jig-tutorial) 🔗
 - [[よくある質問]]
+- [[トラブルシューティング]]
 
 ### 狙い・背景・思想
 
@@ -26,8 +27,8 @@
 ### JIGの設定と他ツールとの統合
 
 - [[設定]]
-- [コマンドライン版の設定](https://github.com/dddjava/jig/tree/master/jig-cli)
-- [Gradle版の設定](https://github.com/dddjava/jig/tree/master/jig-gradle-plugin)
+- [コマンドライン版の設定](https://github.com/dddjava/jig/tree/master/jig-cli) 🔗
+- [Gradle版の設定](https://github.com/dddjava/jig/tree/master/jig-gradle-plugin) 🔗
 - [[Springとの統合]]
 - [[MyBatisとの統合]]
 
@@ -50,7 +51,7 @@
 - [[三層＋ドメインモデル]]
 - [[図の読み取り方]]
 
-### 参考リンク
+### 参考リンク 🔗
 
 - [コードをどまんなかに据えた設計アプローチ](https://speakerdeck.com/irof/kodowodomannakaniju-etashe-ji-apuroti)
 - [JIGの紹介](https://speakerdeck.com/irof/jigfalseshao-jie)
