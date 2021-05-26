@@ -6,6 +6,7 @@
     - [チュートリアル](https://github.com/dddjava/jig-tutorial)
 - 自分たちのコードに適用したい
     - [jig-cli](https://github.com/dddjava/jig/tree/master/jig-cli)を取得して実行するか、[jig-gradle-plugin](https://github.com/dddjava/jig/tree/master/jig-gradle-plugin)を使用してください。
+    - [jig-maven-plugin](https://github.com/irof/jig-maven-plugin)もあります （ベータ）
 
 # JIGのコンセプト
 
