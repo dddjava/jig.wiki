@@ -32,6 +32,7 @@
 - [[JIGの設定]]
 - [コマンドライン版の設定](https://github.com/dddjava/jig/tree/master/jig-cli) 🔗
 - [Gradle版の設定](https://github.com/dddjava/jig/tree/master/jig-gradle-plugin) 🔗
+- [[JIGをCIで使用する]]
 
 ### JIGの利用シナリオ
 
