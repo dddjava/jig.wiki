@@ -29,11 +29,9 @@
 
 ### JIGの設定と他ツールとの統合
 
-- [[設定]]
+- [[JIGの設定]]
 - [コマンドライン版の設定](https://github.com/dddjava/jig/tree/master/jig-cli) 🔗
 - [Gradle版の設定](https://github.com/dddjava/jig/tree/master/jig-gradle-plugin) 🔗
-- [[Springとの統合]]
-- [[MyBatisとの統合]]
 
 ### JIGの利用シナリオ
 
