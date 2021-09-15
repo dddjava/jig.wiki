@@ -5,7 +5,7 @@ CIで出力する場合も特別な環境は必要ありません。
 SVGやDOT形式で出力するか、環境に日本語フォントをインストールして実行してください。
 
 
-# CIでの出力例
+# CIでの使用例
 
 - JIG
     - https://github.com/dddjava/jig/blob/main/.github/workflows/
