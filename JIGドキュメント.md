@@ -1,8 +1,6 @@
 JIGが生成するドキュメントを **JIGドキュメント** と呼びます。
 
-JIGドキュメントには一覧、図、概要があります。
-
-JIGドキュメントの一覧は [JigDocument](https://github.com/dddjava/jig/blob/main/jig-core/src/main/java/org/dddjava/jig/domain/model/documents/documentformat/JigDocument.java) を参照ください。
+JIGドキュメントには一覧、図、概要があります。バリエーションは [JigDocument](https://github.com/dddjava/jig/blob/main/jig-core/src/main/java/org/dddjava/jig/domain/model/documents/documentformat/JigDocument.java) を参照ください。
 
 ## JIGドキュメントの立ち位置
 
